@@ -494,8 +494,9 @@ Shiny apps, widgets, and templates for interactive data analysis.
   An Iosevka custom build inspired by Anthropic Mono\
   [GitHub](https://github.com/nanxstats/anthrosevka) |
   [Blog post](https://nanx.me/blog/post/anthrosevka-mono/)
-- [Automata Mono](https://github.com/nanxstats/automata-mono)\
-  Coding font based on Roboto Mono with programming ligatures and redrawn glyphs
+- [Automata Mono](https://nanx.me/automata-mono/)\
+  Coding font based on Roboto Mono with programming ligatures and redrawn glyphs\
+  [GitHub](https://github.com/nanxstats/automata-mono)
 - [Ergonomic Mono](https://github.com/nanxstats/ergonomic-mono)\
   Customizable coding font with selectable glyph variants and programming ligatures
 - [Courier Prime Sans Ligaturized](https://github.com/nanxstats/courier-prime-sans-ligaturized)\
