@@ -496,7 +496,8 @@ Shiny apps, widgets, and templates for interactive data analysis.
   [Blog post](https://nanx.me/blog/post/anthrosevka-mono/)
 - [Automata Mono](https://nanx.me/automata-mono/)\
   Coding font based on Roboto Mono with programming ligatures and redrawn glyphs\
-  [GitHub](https://github.com/nanxstats/automata-mono)
+  [GitHub](https://github.com/nanxstats/automata-mono) |
+  [Blog post](https://nanx.me/blog/post/automata-mono/)
 - [Ergonomic Mono](https://github.com/nanxstats/ergonomic-mono)\
   Customizable coding font with selectable glyph variants and programming ligatures
 - [Courier Prime Sans Ligaturized](https://github.com/nanxstats/courier-prime-sans-ligaturized)\
